@@ -44,6 +44,7 @@ Dave Pitt
 * [Celtx](https://www.celtx.com/) - Online and app based tool which specialises in film and stage scripts. <img src="Assets\apple-logo.png" width = 15 alt="Apple Logo"> <img src="Assets\windows-logo.png" width = 15 alt="Windows Logo"> <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
 * [Final Draft](https://www.finaldraft.com/) - The Hollywood standard. Also includes mobile versions. <img src="Assets\apple-logo.png" width = 15 alt="Apple Logo"> <img src="Assets\windows-logo.png" width = 15 alt="Windows Logo">
 * [Playwriting Templates for LibreOffice](https://github.com/Davethepitt/Playwriting-Templates-For-LibreOffice) - A template which provides some set layouts for playscripts in Libre Office. <img src="Assets\apple-logo.png" width = 15 alt="Apple Logo"> <img src="Assets\linux-logo.png" width = 15 alt="Linux Logo"> <img src="Assets\windows-logo.png" width = 15 alt="Windows Logo">
+* [SpokesX Spoken Script Timer](https://www.spokesx.com/tools/ai-spokesperson-script-timer) - Free browser spoken-script timer that estimates 15s–60s speaking duration from word count across 130, 150, and 170 WPM with structured script templates and no login. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
 * [Trelby](https://trelby.org/) - Free, multiplatform, feature-rich screenwriting program. <img src="Assets\apple-logo.png" width = 15 alt="Apple Logo"> <img src="Assets\linux-logo.png" width = 15 alt="Linux Logo"> <img src="Assets\windows-logo.png" width = 15 alt="Windows Logo">
 
 ### Social / Forums / Discord
