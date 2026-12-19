@@ -58,3 +58,5 @@ Dave Pitt
 * [Name Awesome](https://nameawesome.com/) - U.S. first-name popularity by year and decade since 1880, with meanings and origins. Useful for choosing period-appropriate character names. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
 * [RandomGeneratr](https://randomgeneratr.com/npc-generator) - Free NPC cards with names, motives, flaws, secrets, factions, and story hooks for fiction and tabletop preparation. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
 * [Surname Generator](https://surname-generator.com) - Generates realistic last names by origin (29 cultures including English, Japanese, Russian, Brazilian, Nigerian) plus fantasy, D&D and sci-fi flavors — useful for naming characters across stories. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
+* [ReadHandwriting](https://readhandwriting.com/) - Converts multi-page handwritten drafts and scanned PDFs into editable Word (.docx) files with side-by-side `[unclear]` proofreading (free Page 1 preview, pay-once pack). <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
+
