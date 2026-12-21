@@ -23,6 +23,7 @@ Dave Pitt
 
 ### Novels and Short Stories
 * [Novel Writer](https://novelwriter.io/) - Cross platform plain text editor suited to larger projects. <img src="Assets\apple-logo.png" width = 15 alt="Apple Logo"> <img src="Assets\linux-logo.png" width = 15 alt="Linux Logo"> <img src="Assets\windows-logo.png" width = 15 alt="Windows Logo">
+* [Quarry](https://thestoryshack.com/writer/novel-writing-software/) - Draft chapters and scenes with character profiles beside the manuscript. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
 * [Scrivener](https://www.literatureandlatte.com/scrivener/overview/) - Feature rich word processor for writers. <img src="Assets\apple-logo.png" width = 15 alt="Apple Logo"> <img src="Assets\windows-logo.png" width = 15 alt="Windows Logo">
 * [yWriter](https://www.spacejock.com/yWriter.html) - Basic but powerful plain text editor suited to larger projects. <img src="Assets\apple-logo.png" width = 15 alt="Apple Logo"> <img src="Assets\windows-logo.png" width = 15 alt="Windows Logo">
 * [RelationCanvas](https://relationcanvas.com/) - Free browser character relationship charts for fiction; labeled one-way arrows; PNG/SVG export; no account.
