@@ -52,6 +52,7 @@ Dave Pitt
 
 ### Writing Assistance
 * [Cliche Finder](http://cliche.theinfo.org/) - Finds cliches in your writing. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
+* [Fantasy Kingdom Name Generator](https://bookcoverslab.com/tools/fantasy-kingdom-name-generator) - Generates fantasy kingdom, empire and realm names with pronunciation, meaning and story motifs for worldbuilding. Free, no signup. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
 * [Grammarly](https://www.grammarly.com/) - Writing assistant tool which reviews spelling, grammar and tone. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
 * [Hemingway App](https://hemingwayapp.com/) - Desktop and online app which helps with readability of text. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
 * [kdpbook.io Word Count to Page Count](https://kdpbook.io/kdp/word-count-to-page-count) - Estimates how many printed pages a manuscript will fill from its word count, trim size and font size. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
