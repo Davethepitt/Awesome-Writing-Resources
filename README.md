@@ -54,6 +54,7 @@ Dave Pitt
 * [Cliche Finder](http://cliche.theinfo.org/) - Finds cliches in your writing. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
 * [Grammarly](https://www.grammarly.com/) - Writing assistant tool which reviews spelling, grammar and tone. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
 * [Hemingway App](https://hemingwayapp.com/) - Desktop and online app which helps with readability of text. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
+* [KDPanda Copyright Page](https://kdpanda.com/tools/copyright-page-generator) - Puts the facts of your book in the usual order for the copyright page at the front. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
 * [kdpbook.io Word Count to Page Count](https://kdpbook.io/kdp/word-count-to-page-count) - Estimates how many printed pages a manuscript will fill from its word count, trim size and font size. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
 * [Name Awesome](https://nameawesome.com/) - U.S. first-name popularity by year and decade since 1880, with meanings and origins. Useful for choosing period-appropriate character names. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
 * [RandomGeneratr](https://randomgeneratr.com/npc-generator) - Free NPC cards with names, motives, flaws, secrets, factions, and story hooks for fiction and tabletop preparation. <img src="Assets\cloud.png" width = 15 alt="Cloud Logo">
